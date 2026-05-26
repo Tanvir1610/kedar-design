@@ -1,0 +1,8 @@
+{
+  "name": "Kedar Designs",
+  "description": "An elite architectural and interior design firm's premium landing page, showcasing bespoke residential and commercial spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
